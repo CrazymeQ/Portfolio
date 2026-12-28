@@ -6644,13 +6644,17 @@ if ('IntersectionObserver' in window && slot) {
 
       // Initialize all loops safely after window load
       window.onload = function () {
-        startBrainstormLoop();
-        startMediLogLoop();
-        startRupeeLoop();
-        startAtsLoop();
-        startVaultLoop();
-        initThreeBackground();
-      };
+  startBrainstormLoop();
+  startMediLogLoop();
+  startRupeeLoop();
+  startAtsLoop();
+  startVaultLoop();
+  if ('requestIdleCallback' in window) {
+    requestIdleCallback(() => initThreeBackground(), { timeout: 2000 });
+  } else {
+    setTimeout(initThreeBackground, 1200);
+  }
+};
     })();
   </script>
 </body>
