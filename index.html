@@ -5748,7 +5748,18 @@
           .replace('</head>', embedStyle + '</head>')
           .replace('</body>', embedBridgeScript + '</body>');
 
-        iframe.srcdoc = embedHtml;
+       const slot = document.getElementById('rupeeradar-slot');
+if ('IntersectionObserver' in window && slot) {
+  const io = new IntersectionObserver((entries, obs) => {
+    if (entries[0].isIntersecting) {
+      iframe.srcdoc = embedHtml;
+      obs.disconnect();
+    }
+  }, { rootMargin: '300px' });
+  io.observe(slot);
+} else {
+  iframe.srcdoc = embedHtml;
+}
 
         window.addEventListener('message', (event) => {
           if (event && event.data && event.data.type === 'RUPEERADAR_OPEN_FULL') {
