@@ -761,17 +761,14 @@
             <!-- Soft radial aura -->
             <div class="absolute inset-0 rounded-full bg-emeraldSignal/20 blur-xl scale-110 pointer-events-none"></div>
             <!-- Portrait Frame -->
-            <button
+            <div
+              id="hero-avatar-frame"
 
-type="button"
 
-id="hero-avatar-frame"
-
-onclick="triggerPhotoUpload()"
 
 class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border border-white/20 bg-[#0B0F17] p-1 shadow-2xl overflow-hidden avatar-float cursor-pointer focus:outline-none focus:ring-2 focus:ring-emeraldSignal/60"
 
-title="Click to load your portrait photo in preview"
+
 
 >
               <img
@@ -829,11 +826,7 @@ title="Click to load your portrait photo in preview"
                 <!-- Subtle Confident Smile -->
                 <path d="M53 67.5 Q60 70.5 67 67.5" stroke="#854D3D" stroke-width="1.8" stroke-linecap="round"/>
               </svg>
-              <!-- Subtle Hover Pill -->
-              <span class="portrait-hint absolute inset-0 rounded-full bg-obsidian/70 flex items-center justify-center font-mono text-[9.5px] text-ink uppercase tracking-[0.06em]">
-                Load Photo
-              </span>
-            </button>
+            </div>
             <!-- Online Building Indicator -->
             <span class="absolute bottom-1 right-1 w-3.5 h-3.5 rounded-full bg-emeraldSignal border-2 border-obsidian pointer-events-none"></span>
           </div>
@@ -2875,13 +2868,13 @@ title="Click to load your portrait photo in preview"
             <button
               type="button"
               id="about-portrait-drop"
-              onclick="triggerPhotoUpload()"
+              
               class="portrait-trigger relative block w-full aspect-[4/5] rounded-xl border border-white/[0.1] bg-[#0B0F17] overflow-hidden cursor-pointer text-left focus:outline-none focus:ring-2 focus:ring-emeraldSignal/50"
               title="Click or drag &amp; drop your photo (image (2).jpg) to display live"
             >
               <img
                 data-ayush-photo
-                src="image (2).jpg"
+                src="assets/ayush-photo.jpg"
                 alt="Ayush Sahu — Product &amp; Automation Builder"
 
                 width="400"
@@ -3373,7 +3366,7 @@ title="Click to load your portrait photo in preview"
   </div>
 
   <!-- Hidden File Input for Live Preview of Ayush's Real Photo -->
-  <input id="ayush-photo-input" type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)" />
+  
 
   <!-- Exact RupeeRadar Interactive Android Portfolio Demo Source (Non-executable RAWTEXT container) -->
   <script type="text/plain" id="rupeeradar-raw-source">
