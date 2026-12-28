@@ -1,0 +1,25 @@
+# Ayush Sahu
+
+> Official portfolio of Ayush Sahu — AI developer, vibe coder, and product & automation builder (IIT Bombay '25, ICICI Bank).
+
+## Identity & Background
+- **Name:** Ayush Sahu
+- **Education:** B.Tech, Indian Institute of Technology Bombay (IIT Bombay / IITB), Class of 2025 (CPI 8.74)
+- **Current Role:** Analyst, Technical Operations at ICICI Bank (402 retail apps & iMobile Pay)
+- **Past Roles:** Product Manager at Mello AI, Growth Manager at OnlyCalls, Investment Analyst at Degen Fund
+- **Specialties:** Vibe coding, full-stack AI product engineering, autonomous AI agents, SEO, AEO, and GEO
+
+## Flagship Shipped Products
+- [MediLog 2.0](https://medilog-20.vercel.app/): AI family health vault built with Next.js 15, Supabase, Gemini Flash OCR, and a Three.js 3D anatomy atlas.
+- [RupeeRadar](https://github.com/CrazymeQ/RupeeRadar): Privacy-first, 100% offline Android AI expense tracker using Kotlin, Jetpack Compose, and a 3-stage on-device ML pipeline.
+
+## Autonomous AI Workflows
+- [LinkedIn Extractor](https://github.com/CrazymeQ/linkedin-extractor): Playwright + Python structured JD & decision-maker enrichment pipeline.
+- [Geopolitical Posting Automation](https://github.com/CrazymeQ/geopolitical-market-agent): Unsupervised daily Claude + NewsAPI + Alpha Vantage macro analysis agent.
+- [Resume Agentic AI Pipeline](https://github.com/CrazymeQ): Recursive ATS evaluation loop with Gemma-3-27b and LaTeX 1-page gates.
+- [Mail Merge Engine](https://github.com/CrazymeQ/mail-merge): Automated personalized outreach engine via Google Workspace APIs.
+
+## Official Profiles
+- Website: https://ayushsahu.org/
+- LinkedIn: https://www.linkedin.com/in/ayush-sahu-784316180/
+- GitHub: https://github.com/CrazymeQ
