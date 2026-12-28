@@ -2,12 +2,12 @@
 <html lang="en" class="dark scroll-smooth">
 <head>
   <meta charset="UTF-8" />
-
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ayush Sahu — AI Developer, Vibe Coder &amp; Product Builder (IIT Bombay | ICICI Bank)</title>
-  <meta name="description" content="Official portfolio of Ayush Sahu (IIT Bombay '25, ICICI Bank). AI developer and vibe coder building autonomous workflows, MediLog 2.0, RupeeRadar, and SEO/GEO systems." />
+  <title>Ayush Sahu — Product, AI &amp; Automation Builder</title>
+
+<meta name="description" content="Portfolio of Ayush Sahu. Product, AI & Automation Builder creating full-stack AI apps (MediLog 2.0, RupeeRadar) and SEO/GEO systems." />
   <link rel="canonical" href="https://ayushsahu.org/" />
+
 
 
   <!-- Inline SVG Favicon (Prevents /favicon.ico 404 Console Error) -->
@@ -29,30 +29,18 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Ayush Sahu",
-    "alternateName": ["Ayush Sahu IITB", "Ayush Sahu IIT Bombay", "ayushsahu"],
     "url": "https://ayushsahu.org",
-    "image": "https://ayushsahu.org/assets/ayush-photo.jpg",
-    "jobTitle": "AI Product Engineer, Vibe Coder & Technical Operations Analyst",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "ICICI Bank"
-    },
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Indian Institute of Technology Bombay",
-      "alternateName": ["IIT Bombay", "IITB"]
-    },
+    "jobTitle": "Product, AI & Automation Builder",
     "knowsAbout": [
-      "Vibe Coding",
-      "AI Development",
       "AI Product Engineering",
-      "Autonomous AI Agents",
+      "SEO",
+      "Answer Engine Optimization (AEO)",
       "Generative Engine Optimization (GEO)",
-      "SEO"
+      "Full-Stack Development"
     ],
     "sameAs": [
-      "https://www.linkedin.com/in/ayush-sahu-784316180/",
-      "https://github.com/CrazymeQ"
+      "https://github.com/CrazymeQ",
+      "https://www.linkedin.com/in/ayush-sahu-784316180/"
     ]
   }
   </script>
@@ -61,37 +49,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   />
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            obsidian: '#050608',
-            surface: '#0C0F14',
-            ink: '#F5F7FA',
-            muted: '#8B93A1',
-            emeraldSignal: '#22C58B',
-            iceBlue: '#60A5FA',
-            amberSignal: '#FBBF24',
-          },
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-            display: ['"Space Grotesk"', 'Inter', 'sans-serif'],
-            mono: ['"JetBrains Mono"', 'monospace'],
-          },
-        },
-      },
-    };
-  </script>
+  <!-- Static Compiled Tailwind CSS -->
+<link rel="stylesheet" href="assets/tailwind.min.css" />
 
-  <!-- Three.js r128 -->
   <!-- Three.js r128 -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
 
@@ -677,7 +641,7 @@
 
     /* Editorial Serif for Real Figment Deck Slide 1 */
     .font-editorial {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: Georgia, 'Times New Roman', serif;
     }
 
     /* IDfy Circular Micro-Dot Ring Rotation */
@@ -726,6 +690,344 @@
       transform: scaleX(1);
       opacity: 1;
     }
+
+    /* Hide scrollbar utility */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* ============================================================
+       MOBILE-ONLY OPTIMISATIONS (STRICTLY < 768px — ZERO DESKTOP IMPACT)
+    ============================================================ */
+    @media (max-width: 767px) {
+      body {
+        padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+      }
+
+      /* Skip heavy 3D WebGL backdrop on mobile portrait screens */
+      #bg-canvas {
+        display: none;
+      }
+
+      /* Lighter blur on mobile GPUs for smoother 60fps scroll */
+      .glass-panel {
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+      }
+
+      /* Prevent iOS Safari auto-zoom when tapping contact form inputs */
+      #contact-email,
+      #contact-message {
+        font-size: 16px !important;
+      }
+
+      /* Compact mobile hero typography & spacing */
+      #home {
+        min-height: auto;
+        padding-top: 4.75rem;
+        padding-bottom: 2.5rem;
+      }
+
+      /* Mobile brainstorming step cards */
+      .m-step-card {
+        transition: border-color 0.35s ease, background-color 0.35s ease, opacity 0.35s ease, transform 0.35s var(--ease);
+      }
+      .m-step-card.m-active {
+        border-color: rgba(34, 197, 139, 0.45);
+        background-color: rgba(34, 197, 139, 0.06);
+      }
+      .m-step-card.m-killed {
+        opacity: 0.48;
+        border-color: rgba(248, 113, 113, 0.35);
+      }
+      .m-step-card.m-killed .m-strike {
+        text-decoration: line-through;
+        text-decoration-color: #F87171;
+        text-decoration-thickness: 1.5px;
+      }
+
+      /* Step 2: Slash excessive mobile vertical scroll in Projects & Case Studies */
+      #projects,
+      #case-studies {
+        padding-top: 3rem !important;
+        padding-bottom: 3rem !important;
+      }
+      #projects > .max-w-6xl {
+        gap: 0;
+      }
+      #projects > .max-w-6xl > :not([hidden]) ~ :not([hidden]) {
+        margin-top: 2.5rem !important;
+      }
+      #case-studies > .max-w-6xl > :not([hidden]) ~ :not([hidden]) {
+        margin-top: 1.5rem !important;
+      }
+      #projects .section-chapter,
+      #case-studies .section-chapter {
+        padding-bottom: 1.1rem;
+      }
+      #projects h2.section-headline,
+      #case-studies h2.section-headline {
+        font-size: 30px !important;
+        line-height: 1.06 !important;
+      }
+
+      /* Mobile MediLog 2-tab switcher (Desktop shows both panels side-by-side) */
+      .m-tab-pill {
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.03);
+        color: #8B93A1;
+        transition: all 0.25s ease;
+      }
+      .m-tab-pill.active {
+        border-color: rgba(56, 189, 248, 0.5);
+        background: rgba(56, 189, 248, 0.14);
+        color: #7DD3FC;
+      }
+      #medilog-showcase[data-mobile-tab="ocr"] #medilog-ui-card {
+        display: none !important;
+      }
+      #medilog-showcase[data-mobile-tab="ui"] #medilog-ocr-card {
+        display: none !important;
+      }
+
+      /* Mobile Automation horizontal chip strip (03 - 07) */
+      .m-auto-chip {
+        border: 1px solid rgba(255, 255, 255, 0.09);
+        background: rgba(12, 15, 22, 0.65);
+        color: #8B93A1;
+        transition: all 0.25s ease;
+      }
+      .m-auto-chip.active {
+        border-color: rgba(34, 197, 139, 0.55);
+        background: rgba(34, 197, 139, 0.16);
+        color: #F5F7FA;
+      }
+
+      /* Fix cramped 3-column mini-grids on 360px-390px viewports */
+      #auto-linkedin-grid,
+      #auto-resume-grid {
+        grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+      }
+      #idfy-roi-grid {
+        gap: 0.5rem !important;
+      }
+      #idfy-roi-grid > div {
+        padding-left: 0.45rem !important;
+        padding-right: 0.45rem !important;
+      }
+
+      /* Compact mobile Case Study tabs & tap-friendly PDF CTA pills */
+      #case-studies .dossier-tab {
+        padding: 0.65rem 0.75rem !important;
+      }
+      #case-studies .case-stage-card {
+        padding: 1.1rem !important;
+      }
+      #case-studies .case-action-row {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.6rem !important;
+      }
+      #case-studies .case-action-row a,
+      #case-studies .case-action-row button {
+        justify-content: center;
+        padding: 0.62rem 0.75rem;
+        border-radius: 0.75rem;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.04);
+        font-size: 12.5px;
+      }
+      #case-studies .case-action-row a::after,
+      #case-studies .case-action-row button::after {
+        display: none;
+      }
+
+      /* Collapsible Case Study live telemetry strips on mobile (always open on desktop) */
+      .case-telemetry-wrap .case-telemetry-body {
+        display: none;
+      }
+      .case-telemetry-wrap.is-open .case-telemetry-body {
+        display: block;
+      }
+
+      /* ========================================================
+         STEP 3: MOBILE SCROLL COMPRESSION & HORIZONTAL SWIPE RAILS
+         (Experience, Certifications, Leadership, About, Skills, Contact)
+      ======================================================== */
+      #experience,
+      #certifications,
+      #leadership,
+      #about,
+      #skills {
+        padding-top: 2.75rem !important;
+        padding-bottom: 2.75rem !important;
+      }
+      #contact {
+        padding-top: 3rem !important;
+        padding-bottom: 3.5rem !important;
+      }
+
+      #experience > .max-w-6xl > :not([hidden]) ~ :not([hidden]),
+      #certifications > .max-w-6xl > :not([hidden]) ~ :not([hidden]),
+      #leadership > .max-w-6xl > :not([hidden]) ~ :not([hidden]),
+      #skills > .max-w-6xl > :not([hidden]) ~ :not([hidden]) {
+        margin-top: 1.5rem !important;
+      }
+
+      #experience .section-chapter,
+      #certifications .section-chapter,
+      #leadership .section-chapter,
+      #about .section-chapter,
+      #skills .section-chapter {
+        padding-bottom: 1rem;
+      }
+
+      #experience h2.section-headline,
+      #certifications h2.section-headline,
+      #leadership h2.section-headline,
+      #about h2.section-headline,
+      #skills h2.section-headline {
+        font-size: 28px !important;
+        line-height: 1.08 !important;
+      }
+
+      /* Reusable Horizontal Snap Carousel for Mobile Only */
+      .mobile-snap-rail {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        gap: 0.85rem !important;
+        margin-left: -1.25rem;
+        margin-right: -1.25rem;
+        padding-left: 1.25rem !important;
+        padding-right: 1.25rem !important;
+        padding-bottom: 0.35rem;
+        border-left: none !important;
+      }
+      .mobile-snap-rail::-webkit-scrollbar {
+        display: none;
+      }
+      .mobile-snap-rail {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      .mobile-snap-rail > * {
+        margin-top: 0 !important;
+        flex: 0 0 85vw;
+        max-width: 340px;
+        scroll-snap-align: start;
+      }
+      .mobile-snap-rail.rail-compact > * {
+        flex: 0 0 78vw;
+        max-width: 300px;
+      }
+
+      /* Experience mobile swipe cards: hide vertical timeline dots & tighten padding */
+      #experience-timeline > div {
+        padding: 1.15rem !important;
+      }
+      #experience-timeline > div > span.rounded-full {
+        display: none !important;
+      }
+      #experience-timeline ul {
+        font-size: 13px !important;
+        line-height: 1.55 !important;
+      }
+
+      /* Certifications, Leadership & Skills card density on mobile */
+      #certifications-rail > div {
+        padding: 1rem !important;
+      }
+      #leadership-flagship > div {
+        padding: 1.1rem !important;
+      }
+      #leadership-roles > div {
+        padding: 1rem !important;
+      }
+      #skills-rail > div {
+        padding: 1.1rem !important;
+      }
+
+      /* Soften background watermark emblems on narrow mobile cards for higher text contrast */
+      .watermark-emblem {
+        opacity: 0.14 !important;
+        width: 7.25rem !important;
+        height: 7.25rem !important;
+      }
+
+      /* About section mobile spacing & readability */
+      #about > .max-w-6xl {
+        gap: 1.5rem !important;
+      }
+      #about .about-story-copy {
+        font-size: 14px !important;
+        line-height: 1.65 !important;
+      }
+      #about .about-story-copy > :not([hidden]) ~ :not([hidden]) {
+        margin-top: 0.85rem !important;
+      }
+
+      /* Contact section mobile polish */
+      #contact h2 {
+        font-size: 30px !important;
+      }
+      #portfolio-contact-form {
+        padding: 1.15rem !important;
+      }
+      #contact-submit-btn {
+        width: 100%;
+        padding-top: 0.75rem;
+        padding-bottom: 0.75rem;
+      }
+    }
+
+    /* Step 4: Pause decorative CSS animations on off-screen sections to save mobile GPU/battery */
+    .section-paused .pipeline-packet,
+    .section-paused .radar-sweep,
+    .section-paused .microdot-ring,
+    .section-paused .avatar-float,
+    .section-paused .avatar-eye,
+    .section-paused .live-dot {
+      animation-play-state: paused !important;
+    }
+
+    /* Respect OS Reduced Motion preference */
+    @media (prefers-reduced-motion: reduce) {
+      .pipeline-packet,
+      .radar-sweep,
+      .microdot-ring,
+      .avatar-float,
+      .avatar-eye,
+      .live-dot {
+        animation: none !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+
+    /* Subtle Interactive "Try Me" Badge Glow for RupeeRadar */
+    @keyframes tryMeGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(34, 197, 139, 0.42); }
+      50% { box-shadow: 0 0 0 7px rgba(34, 197, 139, 0); }
+    }
+    .try-me-badge {
+      animation: tryMeGlow 2.4s ease-in-out infinite;
+    }
+
+    /* Sticky mobile dock safe-area support */
+    .mobile-bottom-dock {
+      padding-bottom: max(0.55rem, env(safe-area-inset-bottom, 0px));
+    }
   </style>
 </head>
 
@@ -741,10 +1043,11 @@
   </div>
 
   <!-- ============================================================
-       CLEAN, SIMPLISTIC FLOATING NAVIGATION (ZERO BLOAT)
+       CLEAN, SIMPLISTIC FLOATING NAVIGATION (DESKTOP UNCHANGED · MOBILE OPTIMISED)
   ============================================================ -->
-  <header class="fixed top-0 inset-x-0 z-40 border-b border-white/[0.06] bg-obsidian/70 backdrop-blur-md">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+  <header class="fixed top-0 inset-x-0 z-40 border-b border-white/[0.06] bg-obsidian/80 md:bg-obsidian/70 backdrop-blur-md">
+    <!-- Desktop Header (100% original layout) -->
+    <div class="hidden md:flex max-w-6xl mx-auto px-5 sm:px-8 h-16 items-center justify-between">
       <a href="#home" class="font-display font-semibold tracking-[-0.03em] text-[15px] text-ink hover:text-emeraldSignal transition-colors">
         Ayush Sahu
       </a>
@@ -757,6 +1060,67 @@
         <a href="#contact" class="hover:text-emeraldSignal transition-colors whitespace-nowrap">Contact</a>
       </nav>
     </div>
+
+    <!-- Mobile Header (Zero overflow · Founder quick-action + 1-tap menu) -->
+    <div class="flex md:hidden px-4 h-14 items-center justify-between gap-2">
+      <a href="#home" class="inline-flex items-center gap-2 font-display font-semibold tracking-[-0.03em] text-[15px] text-ink">
+        <span class="w-2 h-2 rounded-full bg-emeraldSignal live-dot shrink-0"></span>
+        <span>Ayush Sahu</span>
+      </a>
+
+      <div class="flex items-center gap-2">
+        <a
+          href="#contact"
+          class="px-3.5 py-2.5 rounded-lg bg-emeraldSignal/15 border border-emeraldSignal/40 font-mono text-[11px] font-medium text-emeraldSignal active:scale-95 transition-transform"
+        >
+          Let’s Talk
+        </a>
+        <button
+          id="mobile-nav-toggle"
+          type="button"
+          onclick="toggleMobileMenu()"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Open navigation menu"
+          class="w-11 h-11 rounded-lg border border-white/12 bg-white/[0.04] flex items-center justify-center text-ink active:scale-95 transition-transform"
+        >
+          <svg id="mobile-menu-icon-open" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="mobile-menu-icon-close" class="w-4 h-4 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-Down Drawer -->
+    <nav
+      id="mobile-nav-drawer"
+      aria-label="Mobile Navigation"
+      class="hidden md:hidden border-t border-white/[0.08] bg-[#07090E]/95 backdrop-blur-xl px-4 py-3 space-y-1"
+    >
+      <a href="#projects" onclick="closeMobileMenu()" class="flex items-center justify-between px-3 py-2.5 rounded-xl text-[14px] font-medium text-ink hover:bg-white/[0.05]">
+        <span>Shipped Products &amp; Agents</span>
+        <span class="font-mono text-[10px] text-emeraldSignal">07 LIVE</span>
+      </a>
+      <a href="#case-studies" onclick="closeMobileMenu()" class="flex items-center justify-between px-3 py-2.5 rounded-xl text-[14px] font-medium text-ink hover:bg-white/[0.05]">
+        <span>Strategy &amp; AEO Case Studies</span>
+        <span class="font-mono text-[10px] text-iceBlue">04 PDFs</span>
+      </a>
+      <a href="#experience" onclick="closeMobileMenu()" class="flex items-center justify-between px-3 py-2.5 rounded-xl text-[14px] font-medium text-ink hover:bg-white/[0.05]">
+        <span>Experience (ICICI · Mello AI)</span>
+        <span class="font-mono text-[10px] text-muted">→</span>
+      </a>
+      <a href="#about" onclick="closeMobileMenu()" class="flex items-center justify-between px-3 py-2.5 rounded-xl text-[14px] font-medium text-ink hover:bg-white/[0.05]">
+        <span>Story &amp; IIT Bombay</span>
+        <span class="font-mono text-[10px] text-muted">→</span>
+      </a>
+      <a href="#contact" onclick="closeMobileMenu()" class="flex items-center justify-between px-3 py-2.5 rounded-xl text-[14px] font-medium text-emeraldSignal bg-emeraldSignal/[0.08] border border-emeraldSignal/25">
+        <span>Contact Directly</span>
+        <span class="font-mono text-[11px]">↗</span>
+      </a>
+    </nav>
   </header>
 
   <main class="relative z-10">
@@ -775,14 +1139,8 @@
             <!-- Portrait Frame -->
             <div
               id="hero-avatar-frame"
-
-
-
-class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border border-white/20 bg-[#0B0F17] p-1 shadow-2xl overflow-hidden avatar-float cursor-pointer focus:outline-none focus:ring-2 focus:ring-emeraldSignal/60"
-
-
-
->
+              class="relative w-20 h-20 md:w-28 md:h-28 rounded-full border border-white/20 bg-[#0B0F17] p-1 shadow-2xl overflow-hidden avatar-float select-none"
+            >
               <img
                 data-ayush-photo
                 src="assets/ayush-photo.jpg"
@@ -845,23 +1203,55 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
         </div>
 
         <!-- Giant Bold Display Name (Direct Reference Layout) -->
-        <h1 class="font-display font-bold tracking-[-0.045em] text-[52px] sm:text-[84px] md:text-[106px] leading-[0.98] text-ink">
+        <h1 class="font-display font-bold tracking-[-0.045em] text-[44px] sm:text-[84px] md:text-[106px] leading-[0.98] text-ink">
           Ayush Sahu
         </h1>
 
         <!-- Catchy Automation & AI Product Positioning Line -->
-        <p class="mt-6 font-display font-semibold tracking-[-0.025em] text-[22px] sm:text-[32px] md:text-[38px] leading-[1.22] text-ink/95 max-w-3xl mx-auto">
+        <p class="mt-4 md:mt-6 font-display font-semibold tracking-[-0.025em] text-[19px] sm:text-[32px] md:text-[38px] leading-[1.24] md:leading-[1.22] text-ink/95 max-w-3xl mx-auto">
           I build AI-native products and autonomous systems that turn messy complexity into shipped scale.
         </p>
 
         <!-- Concise Credibility Bio -->
-        <p class="mt-5 text-[15px] sm:text-[17px] leading-[1.7] text-muted max-w-2xl mx-auto">
+        <p class="mt-3.5 md:mt-5 text-[14px] sm:text-[17px] leading-[1.65] md:leading-[1.7] text-muted max-w-2xl mx-auto">
           Technical Operations at ICICI Bank (402 retail apps &amp; iMobile Pay). Ex-PM at Mello AI &amp; Growth at OnlyCalls.
           IIT Bombay engineer obsessed with testing bold ideas, key-to-key brainstorming, and automating every repeatable workflow.
         </p>
 
-        <!-- Quiet Metadata Strip (Exact Visual Weight of Reference Screenshot) -->
-        <div class="mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[13px] sm:text-[14px] text-muted">
+        <!-- Mobile-Only 3-Second Founder Proof Strip (Hidden on Desktop) -->
+        <div class="mt-5 grid grid-cols-3 gap-2 md:hidden text-left">
+          <div class="rounded-xl border border-white/[0.09] bg-white/[0.03] px-2.5 py-2">
+            <div class="font-display font-bold text-[15px] text-ink leading-none">402</div>
+            <div class="font-mono text-[9px] text-muted uppercase mt-1 leading-tight">ICICI Apps</div>
+          </div>
+          <div class="rounded-xl border border-white/[0.09] bg-white/[0.03] px-2.5 py-2">
+            <div class="font-display font-bold text-[15px] text-emeraldSignal leading-none">7 Live</div>
+            <div class="font-mono text-[9px] text-muted uppercase mt-1 leading-tight">AI Systems</div>
+          </div>
+          <div class="rounded-xl border border-white/[0.09] bg-white/[0.03] px-2.5 py-2">
+            <div class="font-display font-bold text-[15px] text-iceBlue leading-none">IITB ’25</div>
+            <div class="font-mono text-[9px] text-muted uppercase mt-1 leading-tight">8.74 CPI</div>
+          </div>
+        </div>
+
+        <!-- Mobile-Only Above-the-Fold Founder CTAs (Hidden on Desktop) -->
+        <div class="mt-5 flex items-center gap-2.5 md:hidden">
+          <a
+            href="#projects"
+            class="flex-1 py-3 px-4 rounded-xl bg-emeraldSignal text-obsidian font-display font-semibold text-[13.5px] text-center shadow-lg shadow-emeraldSignal/20 active:scale-[0.98] transition-transform"
+          >
+            See Live Work ↓
+          </a>
+          <a
+            href="#case-studies"
+            class="flex-1 py-3 px-4 rounded-xl border border-white/15 bg-white/[0.05] text-ink font-display font-medium text-[13.5px] text-center active:scale-[0.98] transition-transform"
+          >
+            Case Studies
+          </a>
+        </div>
+
+        <!-- Quiet Metadata Strip (Exact Visual Weight of Reference Screenshot — Desktop Primary) -->
+        <div class="hidden md:flex mt-8 flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[13px] sm:text-[14px] text-muted">
           <span class="inline-flex items-center gap-2">
             <svg class="w-4 h-4 text-emeraldSignal" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
               <path stroke-linecap="round" stroke-linejoin="round" d="M20 7H4a2 2 0 00-2 2v9a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2zM16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" />
@@ -886,8 +1276,8 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
           </span>
         </div>
 
-        <!-- Signature Live "How I Think" Key-to-Key Brainstorming Strip -->
-        <div class="mt-14 max-w-4xl mx-auto text-left">
+        <!-- Signature Live "How I Think" Key-to-Key Brainstorming Strip (Desktop — 100% Untouched) -->
+        <div class="hidden md:block mt-14 max-w-4xl mx-auto text-left">
           <div class="glass-panel rounded-2xl overflow-hidden">
             <div class="px-4 sm:px-5 py-3 border-b border-white/[0.07] flex items-center justify-between text-[11px] font-mono text-muted">
               <div class="flex items-center gap-2">
@@ -968,6 +1358,70 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
           </div>
         </div>
 
+        <!-- Mobile-Only "How I Think" Vertical Animated Flow (Zero Clipping · Crisp on 360px+) -->
+        <div class="block md:hidden mt-7 text-left">
+          <div class="glass-panel rounded-2xl overflow-hidden">
+            <div class="px-3.5 py-2.5 border-b border-white/[0.07] flex items-center justify-between gap-2 text-[10px] font-mono text-muted">
+              <span class="text-ink/85 truncate">how-i-build / loop</span>
+              <span id="mobile-board-status" class="text-emeraldSignal shrink-0">01 · framing friction</span>
+            </div>
+
+            <div id="mobile-thinking-flow" class="canvas-grid p-3.5 space-y-2.5">
+              <!-- Step 1: Questioning the Bottleneck -->
+              <div id="m-card-1" class="m-step-card rounded-xl border border-white/12 bg-[#10141D]/95 px-3.5 py-2.5">
+                <div class="font-mono text-[9.5px] uppercase tracking-[0.09em] text-amberSignal mb-1">
+                  01 · Bottleneck Question
+                </div>
+                <p id="m-problem-text" class="text-[12.5px] text-ink/95 leading-snug">
+                  Why do families still lose critical prescriptions before ER visits?
+                </p>
+              </div>
+
+              <!-- Vertical Connector + Split Outcome -->
+              <div class="grid grid-cols-2 gap-2">
+                <div id="m-card-2" class="m-step-card rounded-xl border border-white/10 bg-[#0F131B]/90 px-3 py-2.5">
+                  <div class="flex items-center justify-between font-mono text-[9px] text-muted mb-1">
+                    <span>V1 INSTINCT</span>
+                    <span class="text-red-400">✕ CUT</span>
+                  </div>
+                  <div class="m-strike text-[11.5px] font-medium text-ink/85 leading-snug">
+                    Manual Tracker / Static Folder
+                  </div>
+                </div>
+
+                <div id="m-card-3" class="m-step-card rounded-xl border border-white/10 bg-[#0F131B]/95 px-3 py-2.5">
+                  <div class="flex items-center justify-between font-mono text-[9px] text-emeraldSignal mb-1">
+                    <span>SYSTEM</span>
+                    <span>✓ SHIP</span>
+                  </div>
+                  <div class="text-[11.5px] font-medium text-ink leading-snug">
+                    Zero-Entry AI + Eval Guardrails
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 3: Shipped Outcome Link -->
+              <a
+                href="#projects"
+                id="m-card-4"
+                class="m-step-card rounded-xl border border-iceBlue/35 bg-gradient-to-r from-[#0E1624]/95 to-[#0B1916]/95 px-3.5 py-2.5 flex items-center justify-between gap-2"
+              >
+                <div class="min-w-0">
+                  <div class="font-mono text-[9px] text-iceBlue tracking-[0.08em] uppercase">
+                    Whiteboard → Production
+                  </div>
+                  <div class="text-[12px] font-medium text-ink truncate">
+                    7 Shipped AI Products &amp; Agents
+                  </div>
+                </div>
+                <span class="shrink-0 px-2 py-1 rounded-full bg-emeraldSignal/15 border border-emeraldSignal/35 font-mono text-[9.5px] font-medium text-emeraldSignal">
+                  EXPLORE ↓
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -1021,7 +1475,8 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                 </p>
               </div>
             </div>
-            <div class="shrink-0 pl-16 md:pl-0 flex flex-wrap items-center gap-5">
+            <!-- Desktop Action Links (Untouched) -->
+            <div class="hidden md:flex shrink-0 pl-16 md:pl-0 flex-wrap items-center gap-5">
               <a
                 href="https://medilog-20.vercel.app/"
                 target="_blank"
@@ -1040,13 +1495,59 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                 <span>GitHub Repo</span><span>↗</span>
               </a>
             </div>
+
+            <!-- Mobile-Only Tap-Friendly Action Buttons -->
+            <div class="flex md:hidden items-center gap-2.5">
+              <a
+                href="https://medilog-20.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex-1 py-2.5 px-3.5 rounded-xl bg-[#38BDF8]/15 border border-[#38BDF8]/40 font-mono text-[12px] font-medium text-[#7DD3FC] text-center active:scale-[0.98] transition-transform"
+              >
+                Live Prototype ↗
+              </a>
+              <a
+                data-github-key="medilog"
+                href="https://github.com/CrazymeQ/medilog-2.0"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="py-2.5 px-4 rounded-xl border border-white/12 bg-white/[0.04] font-mono text-[12px] text-ink/85 text-center active:scale-[0.98] transition-transform"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Mobile-Only MediLog View Toggle (Prevents stacking 2 tall cards vertically) -->
+          <div class="grid grid-cols-2 gap-2 md:hidden" role="tablist" aria-label="MediLog Showcase View">
+            <button
+              type="button"
+              role="tab"
+              aria-selected="true"
+              onclick="setMediLogMobileTab('ocr')"
+              data-medilog-tab="ocr"
+              class="m-tab-pill active py-2 px-3 rounded-xl font-mono text-[11px] font-medium flex items-center justify-center gap-1.5 cursor-pointer"
+            >
+              <span class="w-1.5 h-1.5 rounded-full bg-[#38BDF8] live-dot"></span>
+              <span>Live OCR Demo</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              onclick="setMediLogMobileTab('ui')"
+              data-medilog-tab="ui"
+              class="m-tab-pill py-2 px-3 rounded-xl font-mono text-[11px] font-medium flex items-center justify-center gap-1.5 cursor-pointer"
+            >
+              <span>Product UI</span>
+            </button>
           </div>
 
           <!-- Two-Column Showcase: Live OCR Simulation (Left) + Exact 16:9 Product Screenshot (Right) -->
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+          <div id="medilog-showcase" data-mobile-tab="ocr" class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
 
             <!-- Left: Live Animated MediLog 2.0 OCR-to-Safety-Alert UI -->
-            <div class="lg:col-span-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <div id="medilog-ocr-card" class="lg:col-span-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
               <div class="px-5 py-3 border-b border-white/[0.07] flex items-center justify-between">
                 <div class="flex items-center gap-2 font-mono text-[11px] text-ink">
                   <span class="w-2 h-2 rounded-full bg-[#38BDF8] live-dot"></span>
@@ -1057,7 +1558,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
 
               <div class="p-5 flex-1 grid grid-cols-1 sm:grid-cols-12 gap-4 items-stretch">
                 <!-- Scanned Prescription Sheet with Laser -->
-                <div class="sm:col-span-5 relative rounded-xl border border-white/[0.08] bg-[#080B12] p-3.5 overflow-hidden flex flex-col justify-between min-h-[210px]">
+                <div class="sm:col-span-5 relative rounded-xl border border-white/[0.08] bg-[#080B12] p-3.5 overflow-hidden flex flex-col justify-between min-h-[145px] md:min-h-[210px]">
                   <div class="flex items-center justify-between font-mono text-[9px] text-muted border-b border-white/[0.06] pb-2">
                     <span>RX · DR. SHARMA</span>
                     <span class="text-emeraldSignal">DPDP VAULT</span>
@@ -1123,7 +1624,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
             </div>
 
             <!-- Right: MediLog 2.0 Real UI Screenshot (Locked 16:9 Widescreen Aspect Ratio) -->
-            <div class="lg:col-span-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <div id="medilog-ui-card" class="lg:col-span-6 glass-panel rounded-2xl overflow-hidden flex flex-col">
               <div class="px-4 py-3 border-b border-white/[0.07] flex items-center justify-between font-mono text-[10.5px] text-muted">
                 <span>PRODUCT SCREENSHOT · MEDILOG 2.0</span>
                 <a
@@ -1256,7 +1757,8 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                 </p>
               </div>
             </div>
-            <div class="shrink-0 pl-16 md:pl-0">
+            <!-- Desktop Action Link (Untouched) -->
+            <div class="hidden md:block shrink-0 pl-16 md:pl-0">
               <a
                 data-github-key="rupeeradar"
                 href="https://github.com/CrazymeQ/RupeeRadar"
@@ -1267,21 +1769,55 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                 <span>GitHub Repo</span><span>↗</span>
               </a>
             </div>
+
+            <!-- Mobile-Only Tap-Friendly Action Buttons -->
+            <div class="flex md:hidden items-center gap-2.5">
+              <button
+                type="button"
+                onclick="openRupeeRadarFullTab()"
+                class="flex-1 py-2.5 px-3.5 rounded-xl bg-emeraldSignal/15 border border-emeraldSignal/45 font-mono text-[12px] font-medium text-emeraldSignal text-center active:scale-[0.98] transition-transform cursor-pointer"
+              >
+                Try Interactive Demo ↗
+              </button>
+              <a
+                data-github-key="rupeeradar"
+                href="https://github.com/CrazymeQ/RupeeRadar"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="py-2.5 px-4 rounded-xl border border-white/12 bg-white/[0.04] font-mono text-[12px] text-ink/85 text-center active:scale-[0.98] transition-transform"
+              >
+                GitHub ↗
+              </a>
+            </div>
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
-            <!-- Left: Dedicated RupeeRadar Mobile Screenshot Frame (Interactive Android App Embed) -->
-            <div class="lg:col-span-5 order-2 lg:order-1 glass-panel rounded-2xl overflow-hidden flex flex-col">
+            <!-- Left (Desktop Only): True 9:19.5 Smartphone Ratio Interactive RupeeRadar Frame -->
+            <div class="hidden md:flex lg:col-span-5 order-2 lg:order-1 glass-panel rounded-2xl overflow-hidden flex-col">
               <div class="px-4 py-3 border-b border-white/[0.07] flex items-center justify-between gap-2 font-mono text-[10.5px] text-muted">
-                <span>MOBILE SCREENSHOT · RUPEERADAR</span>
-                <span class="text-emeraldSignal/80">DOUBLE-CLICK FOR FULL TAB ↗</span>
+                <span class="inline-flex items-center gap-2 text-ink">
+                  <span class="w-2 h-2 rounded-full bg-emeraldSignal live-dot"></span>
+                  <span>INTERACTIVE APP · TRY ME</span>
+                </span>
+                <button
+                  type="button"
+                  onclick="openRupeeRadarFullTab()"
+                  class="text-emeraldSignal hover:text-white transition-colors cursor-pointer"
+                  title="Open RupeeRadar full interactive demo with SMS simulator in a new tab"
+                >Full Demo ↗</button>
               </div>
               <div
                 id="rupeeradar-slot"
                 ondblclick="openRupeeRadarFullTab()"
-                title="Double-click anywhere on the RupeeRadar app to open full page in a new tab"
-                class="screenshot-slot relative flex-1 min-h-[480px] p-3 sm:p-4 flex items-center justify-center"
+                title="Interact directly inside the phone — or double-click for the full SMS simulator tab"
+                class="screenshot-slot relative flex-1 p-4 sm:p-5 flex flex-col items-center justify-center gap-3.5"
               >
+                <!-- Clear "Try Me" Interactivity Cue (Above Phone Bezel — Zero UI Obstruction) -->
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emeraldSignal/12 border border-emeraldSignal/40 font-mono text-[10px] text-emeraldSignal try-me-badge">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emeraldSignal live-dot"></span>
+                  <span>TRY ME · Click tabs, tap txns &amp; explore live</span>
+                </div>
+
                 <!-- Subtle Popup-Blocker Fallback Banner (Hidden Unless Browser Blocks New Tab) -->
                 <div
                   id="rupeeradar-popup-fallback"
@@ -1302,15 +1838,67 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                   >✕</button>
                 </div>
 
-                <!-- Compact Android Phone Frame Housing the Live Sandboxed RupeeRadar Demo -->
-                <div class="relative w-full max-w-[350px] h-[515px] rounded-[30px] p-[6px] bg-gradient-to-b from-[#272B3B] via-[#11131D] to-[#1D2130] border border-white/15 shadow-[0_24px_60px_-15px_rgba(0,0,0,0.9),0_0_40px_-12px_rgba(124,58,237,0.35)]">
-                  <iframe
-                    id="rupeeradar-embed-iframe"
-                    title="RupeeRadar — Interactive Android App Demo"
-                    sandbox="allow-scripts allow-same-origin allow-downloads allow-popups allow-popups-to-escape-sandbox allow-forms"
-                    class="w-full h-full rounded-[24px] border-0 bg-[#0D0F1A] block"
-                  ></iframe>
+                <!-- Authentic 9:19.5 Smartphone Bezel (300×650 screen housing native 375×812.5 mobile UI @ 0.8x) -->
+                <div class="relative w-[314px] h-[664px] rounded-[42px] p-[7px] bg-gradient-to-b from-[#2A2F42] via-[#121520] to-[#1E2233] border border-white/15 shadow-[0_28px_70px_-16px_rgba(0,0,0,0.92),0_0_44px_-12px_rgba(34,197,139,0.28)] shrink-0">
+                  <!-- Hardware Side Buttons -->
+                  <span aria-hidden="true" class="absolute -right-[3px] top-[128px] w-[3px] h-[42px] bg-slate-500/75 rounded-r"></span>
+                  <span aria-hidden="true" class="absolute -right-[3px] top-[186px] w-[3px] h-[72px] bg-slate-500/75 rounded-r"></span>
+
+                  <div class="relative w-[300px] h-[650px] rounded-[35px] overflow-hidden bg-[#0D0F1A]">
+                    <iframe
+                      id="rupeeradar-embed-iframe"
+                      title="RupeeRadar — Interactive Android App Demo"
+                      sandbox="allow-scripts allow-same-origin allow-downloads allow-popups allow-popups-to-escape-sandbox allow-forms"
+                      style="width: 375px; height: 812.5px; transform: scale(0.8); transform-origin: 0 0;"
+                      class="border-0 bg-[#0D0F1A] block"
+                    ></iframe>
+                  </div>
                 </div>
+
+                <div class="font-mono text-[9.5px] text-muted text-center">
+                  Live clickable prototype · Not an animation · Double-click for Bank SMS Simulator ↗
+                </div>
+              </div>
+            </div>
+
+            <!-- Mobile-Only 1-Tap RupeeRadar Launch Card (Replaces iframe scroll-trap · Clear "Try Me" Interactive Cue) -->
+            <div class="block md:hidden order-2 glass-panel rounded-2xl p-4 border-emeraldSignal/35">
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emeraldSignal/15 border border-emeraldSignal/40 font-mono text-[9.5px] font-semibold text-emeraldSignal try-me-badge">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emeraldSignal live-dot"></span>
+                  <span>TRY ME · LIVE INTERACTIVE APP</span>
+                </span>
+                <span class="font-mono text-[9.5px] text-muted">9:19.5 Full Screen</span>
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-violet-600 to-emeraldSignal flex items-center justify-center font-display font-bold text-lg text-white shrink-0 shadow-lg">
+                    ₹
+                  </div>
+                  <div class="min-w-0">
+                    <div class="font-display font-semibold text-[14.5px] text-ink truncate">Tap to Use RupeeRadar Live</div>
+                    <div class="font-mono text-[10px] text-muted truncate">Clickable Android UI + Bank SMS Simulator</div>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  onclick="openRupeeRadarFullTab()"
+                  class="shrink-0 px-3.5 py-2 rounded-xl bg-emeraldSignal text-obsidian font-mono text-[11px] font-semibold active:scale-95 transition-transform cursor-pointer"
+                >
+                  Try Me ↗
+                </button>
+              </div>
+              <div
+                id="rupeeradar-mobile-fallback"
+                class="hidden mt-2.5 pt-2.5 border-t border-white/[0.08] font-mono text-[10.5px]"
+              >
+                <a
+                  id="rupeeradar-mobile-fallback-link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-emeraldSignal underline"
+                >Tap here to open RupeeRadar in a new tab ↗</a>
               </div>
             </div>
 
@@ -1400,8 +1988,8 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
               </h3>
             </div>
 
-            <!-- Tactile Numbered Stepper Pills (03 · 04 · 05 · 06 · 07) -->
-            <div class="flex flex-wrap items-center gap-2">
+            <!-- Tactile Numbered Stepper Pills (03 · 04 · 05 · 06 · 07 · Desktop Only) -->
+            <div class="hidden md:flex flex-wrap items-center gap-2">
               <button
                 type="button"
                 onclick="stepAutomation(-1)"
@@ -1424,10 +2012,29 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
             </div>
           </div>
 
+          <!-- Mobile-Only Horizontal Scrollable Project Selector (Updates stage directly below) -->
+          <div class="flex md:hidden items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="Automation Projects Mobile">
+            <button type="button" role="tab" aria-selected="true" onclick="selectAutomation(0)" data-auto-mobile-pill="0" class="m-auto-chip active shrink-0 rounded-xl px-3 py-2 font-mono text-[11px] flex items-center gap-1.5 cursor-pointer">
+              <span class="text-[#3898FF] font-semibold">03</span><span>LinkedIn</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" onclick="selectAutomation(1)" data-auto-mobile-pill="1" class="m-auto-chip shrink-0 rounded-xl px-3 py-2 font-mono text-[11px] flex items-center gap-1.5 cursor-pointer">
+              <span class="text-amberSignal font-semibold">04</span><span>Geopolitics</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" onclick="selectAutomation(2)" data-auto-mobile-pill="2" class="m-auto-chip shrink-0 rounded-xl px-3 py-2 font-mono text-[11px] flex items-center gap-1.5 cursor-pointer">
+              <span class="text-emeraldSignal font-semibold">05</span><span>Resume AI</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" onclick="selectAutomation(3)" data-auto-mobile-pill="3" class="m-auto-chip shrink-0 rounded-xl px-3 py-2 font-mono text-[11px] flex items-center gap-1.5 cursor-pointer">
+              <span class="text-rose-400 font-semibold">06</span><span>Mail Merge</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" onclick="selectAutomation(4)" data-auto-mobile-pill="4" class="m-auto-chip shrink-0 rounded-xl px-3 py-2 font-mono text-[11px] flex items-center gap-1.5 cursor-pointer">
+              <span class="text-[#38BDF8] font-semibold">07</span><span>Trend Radr</span>
+            </button>
+          </div>
+
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
 
-            <!-- Left Column: Tactile Numbered Index Rail (03 → 07) -->
-            <div class="lg:col-span-5 flex flex-col justify-between gap-2.5" role="tablist" aria-label="Automation Projects">
+            <!-- Left Column: Tactile Numbered Index Rail (03 → 07 · Desktop/Tablet Only) -->
+            <div class="hidden md:flex lg:col-span-5 flex-col justify-between gap-2.5" role="tablist" aria-label="Automation Projects">
 
               <button type="button" role="tab" aria-selected="true" onclick="selectAutomation(0)" class="auto-nav-item active rounded-xl px-4 py-3 text-left cursor-pointer" data-auto-btn="0">
                 <div class="flex items-center justify-between gap-3">
@@ -1497,7 +2104,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
             </div>
 
             <!-- Right Column: Single Spacious Live Spotlight Stage -->
-            <div class="lg:col-span-7 glass-panel rounded-2xl p-6 sm:p-8 flex flex-col justify-between min-h-[395px]">
+            <div class="lg:col-span-7 glass-panel rounded-2xl p-4 sm:p-6 md:p-8 flex flex-col justify-between md:min-h-[395px]">
 
               <!-- PANE 0: PROJECT 03 — LINKEDIN EXTRACTOR -->
               <div class="stage-pane active flex-col justify-between h-full space-y-6" data-auto-pane="0">
@@ -1523,7 +2130,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                     </span>
                     <span class="text-emeraldSignal">RATE-LIMIT SAFE ✓</span>
                   </div>
-                  <div class="grid grid-cols-3 gap-2 font-mono text-[10px]">
+                  <div id="auto-linkedin-grid" class="grid grid-cols-3 gap-2 font-mono text-[10px]">
                     <div class="rounded-lg bg-white/[0.03] border border-white/[0.06] p-2.5">
                       <div class="text-muted">ROLE DETECTED</div>
                       <div class="text-ink mt-1">APM · Fintech</div>
@@ -1635,7 +2242,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                   <div class="h-2 w-full rounded-full bg-white/[0.08] overflow-hidden">
                     <div id="ats-score-bar" class="h-full rounded-full bg-gradient-to-r from-amberSignal to-emeraldSignal transition-all duration-700" style="width: 64%;"></div>
                   </div>
-                  <div class="grid grid-cols-3 gap-2 pt-1 font-mono text-[9.5px] text-muted">
+                  <div id="auto-resume-grid" class="grid grid-cols-3 gap-2 pt-1 font-mono text-[9.5px] text-muted">
                     <span class="rounded bg-white/[0.03] px-2.5 py-1.5 text-center border border-white/[0.05]">No-Fabrication JSON ✓</span>
                     <span class="rounded bg-white/[0.03] px-2.5 py-1.5 text-center border border-white/[0.05]">LaTeX 1-Page Gate ✓</span>
                     <span class="rounded bg-white/[0.03] px-2.5 py-1.5 text-center border border-white/[0.05]">Drive + Gmail Draft ✓</span>
@@ -1787,7 +2394,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                 Executive strategy decks, AEO/GEO investigations, and product architectures—with each deck’s Page 1 cover ready to inspect or open as a PDF.
               </p>
             </div>
-            <div class="flex flex-col items-start md:items-end gap-3 shrink-0">
+            <div class="hidden md:flex flex-col items-start md:items-end gap-3 shrink-0">
               <div class="hidden md:block chapter-watermark" aria-hidden="true">02</div>
               <div class="flex items-center gap-2 font-mono text-[11px]">
                 <button
@@ -1833,7 +2440,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
         </div>
 
         <!-- Single Spacious Executive Dossier Stage (IDfy Default First) -->
-        <div class="glass-panel rounded-2xl p-6 sm:p-9 reveal">
+        <div class="case-stage-card glass-panel rounded-2xl p-6 sm:p-9 reveal">
 
           <!-- DOSSIER 0: IDFY RETURN FRAUD (FIRST CASE STUDY) -->
           <div class="dossier-pane active grid-cols-1 lg:grid-cols-12 gap-8 items-center" data-case-pane="0">
@@ -1851,7 +2458,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                 <p><strong class="text-ink">01 · Core Innovation:</strong> Designed tamper-evident wide circular micro-dot tags bound to each order ID—cutting or rejoining disrupts the continuous code sequence, verified via smartphone camera before return-label generation.</p>
                 <p><strong class="text-ink">02 · Projected Economics:</strong> Cuts annual return rate from 14.5% → 11%, delivering <strong class="text-ink">9.2x Year-1 ROI</strong> and <strong class="text-ink">44.6x ongoing ROI/yr</strong> (~$6.85M/yr fraud savings).</p>
               </div>
-              <div class="pt-1 flex flex-wrap items-center gap-6">
+              <div class="case-action-row pt-1 flex flex-wrap items-center gap-6">
                 <a
                   href="assets/pdfs/idfy.pdf"
                   target="_blank"
@@ -1925,7 +2532,17 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
             </div>
 
             <!-- Curated Live UI Animation Strip: Circular Micro-Dot Tag Scanner & ROI -->
-            <div class="lg:col-span-12 pt-6 border-t border-white/[0.07]">
+            <div class="case-telemetry-wrap lg:col-span-12 pt-4 md:pt-6 border-t border-white/[0.07]">
+              <button
+                type="button"
+                onclick="toggleCaseTelemetry(this)"
+                aria-expanded="false"
+                class="flex md:hidden w-full items-center justify-between px-3.5 py-2.5 rounded-xl border border-white/[0.09] bg-white/[0.03] font-mono text-[11px] text-ink/90 cursor-pointer"
+              >
+                <span class="truncate">Live Micro-Dot Verification & ROI</span>
+                <span data-toggle-icon class="text-emeraldSignal shrink-0 ml-2">+ Expand</span>
+              </button>
+              <div class="case-telemetry-body mt-3 md:mt-0">
               <div class="rounded-xl border border-white/[0.08] bg-[#070A10] p-5 flex flex-col md:flex-row items-center justify-between gap-6">
                 <div class="flex items-center gap-4">
                   <svg viewBox="0 0 80 80" class="w-16 h-16 shrink-0">
@@ -1942,7 +2559,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                     <div class="font-mono text-[10px] text-muted">Broken cut alters sequence → Instant Fraud Flag</div>
                   </div>
                 </div>
-                <div class="grid grid-cols-3 gap-3 w-full md:w-auto font-mono text-center">
+                <div id="idfy-roi-grid" class="grid grid-cols-3 gap-3 w-full md:w-auto font-mono text-center">
                   <div class="rounded-lg border border-white/[0.07] bg-white/[0.025] px-3.5 py-2.5">
                     <div class="text-[15px] font-bold text-ink">14.5→11%</div>
                     <div class="text-[9px] text-muted mt-0.5">RETURN RATE</div>
@@ -1957,6 +2574,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                   </div>
                 </div>
               </div>
+                          </div>
             </div>
           </div>
 
@@ -1976,7 +2594,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                 <p><strong class="text-ink">01 · Diagnosis:</strong> Cross-referenced SEMrush SG/US, SEOcrawl, Google PSI, and live ChatGPT/Claude/Gemini runs. Uncovered -16.59% SG organic bleed, 32/100 AI score, 58.1% spam referring domains, and 0% visibility on broad expat prompts.</p>
                 <p><strong class="text-ink">02 · Strategic Moves:</strong> Built a 30-60-90 day roadmap defending against Ascott’s next-door lyf Chinatown (25 Mosque St vs 27 Mosque St), fixing CWV/entity schema, and capturing Q1 EP/ONE Pass relocators.</p>
               </div>
-              <div class="pt-1 flex flex-wrap items-center gap-6">
+              <div class="case-action-row pt-1 flex flex-wrap items-center gap-6">
                 <a
                   href="assets/pdfs/figment.pdf"
                   target="_blank"
@@ -2060,7 +2678,17 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
             </div>
 
             <!-- Curated Live UI Animation Strip: Share of Voice & Inverted AI Funnel -->
-            <div class="lg:col-span-12 pt-6 border-t border-white/[0.07]">
+            <div class="case-telemetry-wrap lg:col-span-12 pt-4 md:pt-6 border-t border-white/[0.07]">
+              <button
+                type="button"
+                onclick="toggleCaseTelemetry(this)"
+                aria-expanded="false"
+                class="flex md:hidden w-full items-center justify-between px-3.5 py-2.5 rounded-xl border border-white/[0.09] bg-white/[0.03] font-mono text-[11px] text-ink/90 cursor-pointer"
+              >
+                <span class="truncate">Live SG Search Share & AI Funnel</span>
+                <span data-toggle-icon class="text-emeraldSignal shrink-0 ml-2">+ Expand</span>
+              </button>
+              <div class="case-telemetry-body mt-3 md:mt-0">
               <div class="rounded-xl border border-white/[0.08] bg-[#070A10] p-5 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
                 <div class="md:col-span-6 space-y-3">
                   <div class="flex items-center justify-between font-mono text-[10px]">
@@ -2104,6 +2732,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                   <div class="pipeline-track"><div class="pipeline-packet"></div></div>
                 </div>
               </div>
+                          </div>
             </div>
           </div>
 
@@ -2123,7 +2752,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                 <p><strong class="text-ink">01 · Methodology:</strong> Reused my recursive LLM evaluation loop architecture to score model answers across broad vs. niche notification-infrastructure queries for presence, recommendation share, and factual accuracy.</p>
                 <p><strong class="text-ink">02 · 90-Day Plan:</strong> Targeted documentation schema, structured developer comparison surfaces, and third-party authority citations to turn 0% broad-query recommendation into consistent AI shortlist inclusion.</p>
               </div>
-              <div class="pt-1 flex flex-wrap items-center gap-6">
+              <div class="case-action-row pt-1 flex flex-wrap items-center gap-6">
                 <a
                   href="assets/pdfs/suprsend.pdf"
                   target="_blank"
@@ -2200,7 +2829,17 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
             </div>
 
             <!-- Curated Live UI Animation Strip: Recursive LLM Citation Eval Matrix -->
-            <div class="lg:col-span-12 pt-6 border-t border-white/[0.07]">
+            <div class="case-telemetry-wrap lg:col-span-12 pt-4 md:pt-6 border-t border-white/[0.07]">
+              <button
+                type="button"
+                onclick="toggleCaseTelemetry(this)"
+                aria-expanded="false"
+                class="flex md:hidden w-full items-center justify-between px-3.5 py-2.5 rounded-xl border border-white/[0.09] bg-white/[0.03] font-mono text-[11px] text-ink/90 cursor-pointer"
+              >
+                <span class="truncate">Live 5-Engine Eval Matrix</span>
+                <span data-toggle-icon class="text-emeraldSignal shrink-0 ml-2">+ Expand</span>
+              </button>
+              <div class="case-telemetry-body mt-3 md:mt-0">
               <div class="rounded-xl border border-white/[0.08] bg-[#070A10] p-5 space-y-3.5">
                 <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[10px]">
                   <span class="inline-flex items-center gap-2 text-[#FB923C]">
@@ -2233,6 +2872,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                 </div>
                 <div class="pipeline-track"><div class="pipeline-packet" style="animation-delay: 0.3s;"></div></div>
               </div>
+                          </div>
             </div>
           </div>
 
@@ -2252,7 +2892,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                 <p><strong class="text-ink">01 · System Architecture:</strong> Apache NiFi ETL + Entity Resolution across CMS/AMA/NPPES + Isolation Forest ghost-network flagging + Genetic Algorithm adequacy solver + GBM-powered 15-factor Perception Index.</p>
                 <p><strong class="text-ink">02 · Product Rigor:</strong> Mapped insurer, provider, and patient personas (HealthGuard 1.5M lives), 5-pillar success metrics, and a 3-phase GenAI copilot &amp; predictive churn roadmap.</p>
               </div>
-              <div class="pt-1 flex flex-wrap items-center gap-6">
+              <div class="case-action-row pt-1 flex flex-wrap items-center gap-6">
                 <a
                   href="assets/pdfs/hilabs.pdf"
                   target="_blank"
@@ -2320,7 +2960,17 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
             </div>
 
             <!-- Curated Live UI Animation Strip: 4-Stage HiSelect ML Pipeline -->
-            <div class="lg:col-span-12 pt-6 border-t border-white/[0.07]">
+            <div class="case-telemetry-wrap lg:col-span-12 pt-4 md:pt-6 border-t border-white/[0.07]">
+              <button
+                type="button"
+                onclick="toggleCaseTelemetry(this)"
+                aria-expanded="false"
+                class="flex md:hidden w-full items-center justify-between px-3.5 py-2.5 rounded-xl border border-white/[0.09] bg-white/[0.03] font-mono text-[11px] text-ink/90 cursor-pointer"
+              >
+                <span class="truncate">Live 4-Stage HiSelect ML Pipeline</span>
+                <span data-toggle-icon class="text-emeraldSignal shrink-0 ml-2">+ Expand</span>
+              </button>
+              <div class="case-telemetry-body mt-3 md:mt-0">
               <div class="rounded-xl border border-white/[0.08] bg-[#070A10] p-5 space-y-3.5">
                 <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[10px]">
                   <span class="inline-flex items-center gap-2 text-[#93C5FD]">
@@ -2349,6 +2999,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                 </div>
                 <div class="pipeline-track"><div class="pipeline-packet" style="animation-delay: 0.6s;"></div></div>
               </div>
+                          </div>
             </div>
           </div>
 
@@ -2395,8 +3046,14 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
           </div>
         </div>
 
-        <!-- Clean Vertical Timeline of All 4 Companies (Consistent Brand Colors) -->
-        <div class="relative border-l border-white/[0.10] pl-6 sm:pl-9 space-y-8">
+        <!-- Mobile-Only Swipe Cue -->
+        <div class="flex md:hidden items-center justify-between font-mono text-[10.5px] text-muted">
+          <span class="text-ink/80">4 Roles · ICICI → Degen Fund</span>
+          <span class="text-[#FB923C]">Swipe →</span>
+        </div>
+
+        <!-- Clean Vertical Timeline of All 4 Companies (Desktop Vertical · Mobile Swipe Carousel) -->
+        <div id="experience-timeline" class="mobile-snap-rail relative border-l border-white/[0.10] pl-6 sm:pl-9 space-y-8">
 
           <!-- 1. ICICI Bank (Official ICICI Orange #F37E20) -->
           <div class="relative glass-panel rounded-2xl p-6 sm:p-7 border-l-2 border-l-[#F37E20]/60 reveal">
@@ -2514,7 +3171,13 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
           </div>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 reveal">
+        <!-- Mobile-Only Swipe Cue -->
+        <div class="flex md:hidden items-center justify-between font-mono text-[10.5px] text-muted">
+          <span class="text-ink/80">6 Verified Credentials · Tap any to inspect</span>
+          <span class="text-iceBlue">Swipe →</span>
+        </div>
+
+        <div id="certifications-rail" class="mobile-snap-rail rail-compact grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 reveal">
 
           <div class="glass-panel interactive-card rounded-xl p-5 flex flex-col justify-between gap-4">
             <div>
@@ -2673,8 +3336,14 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
           </div>
         </div>
 
+        <!-- Mobile-Only Swipe Cue -->
+        <div class="flex md:hidden items-center justify-between font-mono text-[10.5px] text-muted">
+          <span class="text-ink/80">Flagship IITB Leadership</span>
+          <span class="text-emeraldSignal">Swipe →</span>
+        </div>
+
         <!-- Two Flagship Leadership Cards (With Real Logos Clearly Visible in Background) -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 reveal">
+        <div id="leadership-flagship" class="mobile-snap-rail grid grid-cols-1 lg:grid-cols-2 gap-5 reveal">
 
           <div class="group relative overflow-hidden glass-panel rounded-2xl p-6 space-y-4">
             <!-- REAL AAKAAR LOGO (Auto-loads assets/aakaar-logo.jpeg with faithful real-logo vector fallback) -->
@@ -2767,8 +3436,14 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
 
         </div>
 
+        <!-- Mobile-Only Swipe Cue -->
+        <div class="flex md:hidden items-center justify-between font-mono text-[10.5px] text-muted">
+          <span class="text-ink/80">Campus Mentorship &amp; Technical Councils</span>
+          <span class="text-iceBlue">Swipe →</span>
+        </div>
+
         <!-- Additional Campus Roles Strip (Real SMP · Real ITC · Techfest Background Logos) -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 reveal">
+        <div id="leadership-roles" class="mobile-snap-rail rail-compact grid grid-cols-1 md:grid-cols-3 gap-4 reveal">
           <div class="group relative overflow-hidden glass-panel rounded-xl p-5 space-y-2">
             <!-- REAL SMP IIT BOMBAY LOGO (Auto-loads assets/smp-logo.jpeg with faithful real-logo vector fallback) -->
             <img
@@ -2874,15 +3549,12 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
       <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
         <!-- Left: Editorial Portrait Card + Unclipped Official IIT Bombay Seal Credential -->
-        <div class="lg:col-span-5 space-y-5 reveal">
-          <!-- Ayush Editorial Portrait Card (Tries image (2).jpg -> assets/ayush-photo.jpg; click or drag-drop to preview live) -->
-          <div class="glass-panel rounded-2xl p-3 overflow-hidden">
-            <button
-              type="button"
+        <div class="lg:col-span-5 order-2 lg:order-1 space-y-5 reveal">
+          <!-- Ayush Editorial Portrait Card (Desktop Only — Hidden on Mobile to Avoid Duplicate Full-Screen Portrait) -->
+          <div class="hidden md:block glass-panel rounded-2xl p-3 overflow-hidden">
+            <div
               id="about-portrait-drop"
-              
-              class="portrait-trigger relative block w-full aspect-[4/5] rounded-xl border border-white/[0.1] bg-[#0B0F17] overflow-hidden cursor-pointer text-left focus:outline-none focus:ring-2 focus:ring-emeraldSignal/50"
-              title="Click or drag &amp; drop your photo (image (2).jpg) to display live"
+              class="relative block w-full aspect-[4/5] rounded-xl border border-white/[0.1] bg-[#0B0F17] overflow-hidden select-none text-left"
             >
               <img
                 data-ayush-photo
@@ -2966,11 +3638,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
                 </div>
                 <span class="px-2 py-0.5 rounded bg-white/[0.08] border border-white/15 font-mono text-[9.5px] text-ink/90">HYD · IN</span>
               </div>
-              <!-- Subtle Hover Pill for Live Preview Upload -->
-              <span class="portrait-hint absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-obsidian/80 border border-white/15 font-mono text-[10px] text-ink backdrop-blur-md">
-                Click to preview your photo
-              </span>
-            </button>
+            </div>
           </div>
 
           <!-- Dedicated IIT Bombay Academic & CPI Card with Full Unclipped Official IITB Seal -->
@@ -3071,7 +3739,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
         </div>
 
         <!-- Right: Personal Story Narrative -->
-        <div class="lg:col-span-7 space-y-6 reveal">
+        <div class="lg:col-span-7 order-1 lg:order-2 space-y-6 reveal">
           <div class="section-chapter" style="--chapter-accent: #22C58B;">
             <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-emeraldSignal/30 bg-emeraldSignal/[0.08] font-mono text-[11px] uppercase tracking-[0.14em] text-emeraldSignal mb-4">
               <span class="w-1.5 h-1.5 rounded-full bg-emeraldSignal live-dot"></span>
@@ -3082,7 +3750,7 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
             </h2>
           </div>
 
-          <div class="space-y-4 text-[15.5px] leading-[1.75] text-muted">
+          <div class="about-story-copy space-y-4 text-[15.5px] leading-[1.75] text-muted">
             <p>
               I studied Civil Engineering at <strong class="text-ink font-medium">IIT Bombay</strong>, where I fell in love with two seemingly different worlds: structured systems thinking and live storytelling—even winning a <strong class="text-ink font-medium">Gold Medal in Stage Play at Inter-IIT Cultural Meet 6.0</strong>.
             </p>
@@ -3128,7 +3796,13 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
           </div>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+                <!-- Mobile-Only Swipe Cue -->
+        <div class="flex md:hidden items-center justify-between font-mono text-[10.5px] text-muted">
+          <span class="text-ink/80">4 Core Tracks · AI, Product, Eng, Infra</span>
+          <span class="text-iceBlue">Swipe →</span>
+        </div>
+
+        <div id="skills-rail" class="mobile-snap-rail rail-compact grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
 
           <div class="glass-panel rounded-2xl p-6 space-y-4">
             <div class="font-mono text-[11px] uppercase tracking-[0.1em] text-emeraldSignal">AI, Agents &amp; Automation</div>
@@ -3356,6 +4030,41 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
       </div>
     </section>
   </main>
+
+  <!-- Mobile-Only Sticky Founder Action Dock (Auto-hides inside #contact) -->
+  <div
+    id="mobile-sticky-dock"
+    class="mobile-bottom-dock fixed bottom-0 inset-x-0 z-40 md:hidden border-t border-white/[0.09] bg-[#06080D]/92 backdrop-blur-lg px-3 pt-2 transition-transform duration-300"
+  >
+    <div class="max-w-md mx-auto grid grid-cols-4 gap-1.5 font-mono text-[10.5px]">
+      <a
+        href="#projects"
+        class="py-2 rounded-xl border border-white/[0.08] bg-white/[0.03] text-ink/90 text-center active:scale-95 transition-transform"
+      >
+        Work
+      </a>
+      <a
+        href="#case-studies"
+        class="py-2 rounded-xl border border-white/[0.08] bg-white/[0.03] text-ink/90 text-center active:scale-95 transition-transform"
+      >
+        Cases
+      </a>
+      <a
+        href="https://www.linkedin.com/in/ayush-sahu-784316180/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="py-2 rounded-xl border border-white/[0.08] bg-white/[0.03] text-iceBlue text-center active:scale-95 transition-transform"
+      >
+        LinkedIn ↗
+      </a>
+      <a
+        href="#contact"
+        class="py-2 rounded-xl bg-emeraldSignal/20 border border-emeraldSignal/45 text-emeraldSignal font-semibold text-center active:scale-95 transition-transform"
+      >
+        Message
+      </a>
+    </div>
+  </div>
 
   <!-- Document & Certificate Lightbox Modal -->
   <div id="doc-lightbox" class="lightbox-backdrop" onclick="handleLightboxBackdrop(event)" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
@@ -5695,6 +6404,12 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
         link.href = url;
         banner.classList.remove('hidden');
       }
+      const mBanner = document.getElementById('rupeeradar-mobile-fallback');
+      const mLink = document.getElementById('rupeeradar-mobile-fallback-link');
+      if (mBanner && mLink && url) {
+        mLink.href = url;
+        mBanner.classList.remove('hidden');
+      }
     }
 
     function openRupeeRadarFullTab() {
@@ -5759,18 +6474,33 @@ class="portrait-trigger relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border b
           .replace('</head>', embedStyle + '</head>')
           .replace('</body>', embedBridgeScript + '</body>');
 
-       const slot = document.getElementById('rupeeradar-slot');
-if ('IntersectionObserver' in window && slot) {
-  const io = new IntersectionObserver((entries, obs) => {
-    if (entries[0].isIntersecting) {
-      iframe.srcdoc = embedHtml;
-      obs.disconnect();
-    }
-  }, { rootMargin: '300px' });
-  io.observe(slot);
-} else {
-  iframe.srcdoc = embedHtml;
-}
+        const slot = document.getElementById('rupeeradar-slot');
+        const rrDesktopMq = window.matchMedia('(min-width: 768px)');
+        let rrIframeLoaded = false;
+
+        function mountDesktopRupeeIframe() {
+          if (rrIframeLoaded || !rrDesktopMq.matches) return;
+          if ('IntersectionObserver' in window && slot) {
+            const io = new IntersectionObserver((entries, obs) => {
+              if (entries[0].isIntersecting && !rrIframeLoaded) {
+                rrIframeLoaded = true;
+                iframe.srcdoc = embedHtml;
+                obs.disconnect();
+              }
+            }, { rootMargin: '300px' });
+            io.observe(slot);
+          } else {
+            rrIframeLoaded = true;
+            iframe.srcdoc = embedHtml;
+          }
+        }
+
+        mountDesktopRupeeIframe();
+        if (rrDesktopMq.addEventListener) {
+          rrDesktopMq.addEventListener('change', mountDesktopRupeeIframe);
+        } else if (rrDesktopMq.addListener) {
+          rrDesktopMq.addListener(mountDesktopRupeeIframe);
+        }
 
         window.addEventListener('message', (event) => {
           if (event && event.data && event.data.type === 'RUPEERADAR_OPEN_FULL') {
@@ -5796,70 +6526,54 @@ if ('IntersectionObserver' in window && slot) {
       }
     }
 
-    // Live Photo Preview Handler (Syncs Ayush's Real Photo to Both Hero & About Me Frames)
-    function triggerPhotoUpload() {
-      const input = document.getElementById('ayush-photo-input');
-      if (input) input.click();
-    }
-
-    function applyPhotoFile(file) {
-      if (!file) return;
-      try {
-        const objectUrl = URL.createObjectURL(file);
-        document.querySelectorAll('[data-ayush-photo]').forEach((imgEl) => {
-          imgEl.src = objectUrl;
-          imgEl.style.display = 'block';
-          if (imgEl.nextElementSibling) {
-            imgEl.nextElementSibling.style.display = 'none';
-          }
-        });
-      } catch (err) {
-        console.warn('Could not load local photo preview:', err);
-      }
-    }
-
-    function handlePhotoUpload(event) {
-      const file = event.target && event.target.files && event.target.files[0];
-      applyPhotoFile(file);
-    }
-
-    // Enable Drag-and-Drop on the About Me Portrait Card
-    (function enablePortraitDrop() {
-      const dropZone = document.getElementById('about-portrait-drop');
-      if (!dropZone) return;
-      ['dragenter', 'dragover'].forEach((evt) => {
-        dropZone.addEventListener(evt, (e) => {
-          e.preventDefault();
-          dropZone.classList.add('ring-2', 'ring-emeraldSignal');
-        });
-      });
-      ['dragleave', 'drop'].forEach((evt) => {
-        dropZone.addEventListener(evt, (e) => {
-          e.preventDefault();
-          dropZone.classList.remove('ring-2', 'ring-emeraldSignal');
-        });
-      });
-      dropZone.addEventListener('drop', (e) => {
-        const file = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
-        if (file && file.type.startsWith('image/')) {
-          applyPhotoFile(file);
-        }
-      });
-    })();
+    // Portrait photo locked permanently to assets/ayush-photo.jpg
 
     // Interactive Automation Spotlight Controller (Projects 03 – 07)
     let activeAutoIdx = 0;
     const TOTAL_AUTOS = 5;
+
+    // Mobile-Only MediLog 2.0 View Switcher (Live OCR Demo vs Product UI)
+    function setMediLogMobileTab(tab) {
+      const showcase = document.getElementById('medilog-showcase');
+      if (!showcase) return;
+      showcase.setAttribute('data-mobile-tab', tab);
+      document.querySelectorAll('[data-medilog-tab]').forEach((btn) => {
+        const isCurrent = btn.getAttribute('data-medilog-tab') === tab;
+        btn.classList.toggle('active', isCurrent);
+        btn.setAttribute('aria-selected', String(isCurrent));
+      });
+    }
+
+    // Mobile-Only Case Study Telemetry Collapsible Toggle
+    function toggleCaseTelemetry(btn) {
+      const wrap = btn && btn.closest('.case-telemetry-wrap');
+      if (!wrap) return;
+      const isOpen = wrap.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(isOpen));
+      const icon = btn.querySelector('[data-toggle-icon]');
+      if (icon) {
+        icon.textContent = isOpen ? '− Hide' : '+ Expand';
+      }
+    }
 
     function selectAutomation(index) {
       activeAutoIdx = ((index % TOTAL_AUTOS) + TOTAL_AUTOS) % TOTAL_AUTOS;
       document.querySelectorAll('[data-auto-btn]').forEach((btn) => {
         const isCurrent = Number(btn.getAttribute('data-auto-btn')) === activeAutoIdx;
         btn.classList.toggle('active', isCurrent);
+        btn.setAttribute('aria-selected', String(isCurrent));
       });
       document.querySelectorAll('[data-auto-pill]').forEach((pill) => {
         const isCurrent = Number(pill.getAttribute('data-auto-pill')) === activeAutoIdx;
         pill.classList.toggle('active', isCurrent);
+      });
+      document.querySelectorAll('[data-auto-mobile-pill]').forEach((chip) => {
+        const isCurrent = Number(chip.getAttribute('data-auto-mobile-pill')) === activeAutoIdx;
+        chip.classList.toggle('active', isCurrent);
+        chip.setAttribute('aria-selected', String(isCurrent));
+        if (isCurrent && window.matchMedia('(max-width: 767px)').matches) {
+          chip.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        }
       });
       document.querySelectorAll('[data-auto-pane]').forEach((pane) => {
         const isCurrent = Number(pane.getAttribute('data-auto-pane')) === activeAutoIdx;
@@ -6214,8 +6928,88 @@ if ('IntersectionObserver' in window && slot) {
         });
       }
 
-      // 3. Hero Key-to-Key Brainstorming Animation Loop
+      // Step 4 Helper: Viewport & Tab Visibility Gated Loop Controller
+      // Ensures zero timers fire when a section is scrolled off-screen or tab is hidden.
+      function createManagedLoop(targetEl, cycleFn, intervalMs) {
+        if (!targetEl) return { pause: () => {}, resume: () => {} };
+        let timers = [];
+        let active = false;
+        let inViewport = false;
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        function clearAll() {
+          timers.forEach((t) => {
+            if (t.type === 'interval') clearInterval(t.id);
+            else clearTimeout(t.id);
+          });
+          timers = [];
+        }
+
+        const api = {
+          timeout(fn, ms) {
+            const id = setTimeout(() => {
+              if (!active) return;
+              fn();
+            }, ms);
+            timers.push({ type: 'timeout', id });
+            return id;
+          },
+          interval(fn, ms) {
+            const id = setInterval(() => {
+              if (!active) return;
+              fn();
+            }, ms);
+            timers.push({ type: 'interval', id });
+            return id;
+          }
+        };
+
+        function tick() {
+          if (!active) return;
+          cycleFn(api);
+          if (!reducedMotion && intervalMs > 0) {
+            api.timeout(tick, intervalMs);
+          }
+        }
+
+        function start() {
+          if (active || document.hidden) return;
+          active = true;
+          tick();
+        }
+
+        function stop() {
+          if (!active) return;
+          active = false;
+          clearAll();
+        }
+
+        if ('IntersectionObserver' in window) {
+          const io = new IntersectionObserver(
+            (entries) => {
+              inViewport = entries[0].isIntersecting;
+              if (inViewport && !document.hidden) start();
+              else stop();
+            },
+            { threshold: 0.05, rootMargin: '80px 0px' }
+          );
+          io.observe(targetEl);
+        } else {
+          inViewport = true;
+          start();
+        }
+
+        document.addEventListener('visibilitychange', () => {
+          if (document.hidden) stop();
+          else if (inViewport) start();
+        });
+
+        return { pause: stop, resume: start };
+      }
+
+      // 3. Hero Key-to-Key Brainstorming Animation Loop (Viewport-Gated)
       function startBrainstormLoop() {
+        const canvas = document.getElementById('thinking-canvas');
         const cursor = document.getElementById('ayush-cursor');
         const statusEl = document.getElementById('board-status');
         const cardProblem = document.getElementById('card-problem');
@@ -6229,7 +7023,7 @@ if ('IntersectionObserver' in window && slot) {
         const wire2 = document.getElementById('wire-2');
         const wire3 = document.getElementById('wire-3');
 
-        if (!cursor || !problemTyped) return;
+        if (!canvas || !cursor || !problemTyped) return;
 
         const prompts = [
           'Why do families still lose critical prescriptions before ER visits?',
@@ -6237,11 +7031,10 @@ if ('IntersectionObserver' in window && slot) {
         ];
         let promptIdx = 0;
 
-        function runCycle() {
+        createManagedLoop(canvas, (api) => {
           const phrase = prompts[promptIdx % prompts.length];
           promptIdx++;
 
-          // Reset board state
           [cardProblem, cardV1, cardV2, cardShipped].forEach((c) => {
             if (c) c.classList.remove('visible', 'rejected', 'accepted');
           });
@@ -6250,14 +7043,13 @@ if ('IntersectionObserver' in window && slot) {
           problemTyped.textContent = '';
           if (problemCaret) problemCaret.style.display = 'inline-block';
 
-          // Step 1: Drop problem card & type key-to-key
           cursor.style.left = '12%';
           cursor.style.top = '18%';
           if (statusEl) statusEl.textContent = 'framing friction...';
           if (cardProblem) cardProblem.classList.add('visible');
 
           let charIdx = 0;
-          const typer = setInterval(() => {
+          const typer = api.interval(() => {
             charIdx++;
             problemTyped.textContent = phrase.slice(0, charIdx);
             if (charIdx >= phrase.length) {
@@ -6266,8 +7058,7 @@ if ('IntersectionObserver' in window && slot) {
             }
           }, 28);
 
-          // Step 2: Test first instinct
-          setTimeout(() => {
+          api.timeout(() => {
             cursor.style.left = '26%';
             cursor.style.top = '56%';
             if (statusEl) statusEl.textContent = 'stress-testing v1...';
@@ -6275,42 +7066,33 @@ if ('IntersectionObserver' in window && slot) {
             if (cardV1) cardV1.classList.add('visible');
           }, 2200);
 
-          // Step 3: Kill weak idea
-          setTimeout(() => {
+          api.timeout(() => {
             if (cardV1) cardV1.classList.add('rejected');
             if (v1Badge) v1Badge.style.opacity = '1';
             if (statusEl) statusEl.textContent = 'cutting friction-heavy v1 ✕';
           }, 3400);
 
-          // Step 4: Wire automated system
-          setTimeout(() => {
+          api.timeout(() => {
             cursor.style.left = '70%';
             cursor.style.top = '54%';
             if (wire2) wire2.classList.add('drawn');
-            if (cardV2) {
-              cardV2.classList.add('visible', 'accepted');
-            }
+            if (cardV2) cardV2.classList.add('visible', 'accepted');
             if (statusEl) statusEl.textContent = 'wiring autonomous guardrails ✓';
           }, 4300);
 
-          // Step 5: Lock shipped outcome
-          setTimeout(() => {
+          api.timeout(() => {
             cursor.style.left = '54%';
             cursor.style.top = '82%';
             if (wire3) wire3.classList.add('drawn');
             if (cardShipped) cardShipped.classList.add('visible');
             if (statusEl) statusEl.textContent = 'shipped to production ✓';
           }, 5600);
-
-          // Loop seamlessly
-          setTimeout(runCycle, 9200);
-        }
-
-        runCycle();
+        }, 9200);
       }
 
-      // 4. MediLog 2.0 Live OCR & Salt Duplicacy Loop
+      // 4. MediLog 2.0 Live OCR & Salt Duplicacy Loop (Viewport-Gated)
       function startMediLogLoop() {
+        const container = document.getElementById('medilog-ocr-card');
         const laser = document.getElementById('ocr-laser');
         const label = document.getElementById('medilog-stage-label');
         const m1 = document.getElementById('med-1');
@@ -6320,15 +7102,14 @@ if ('IntersectionObserver' in window && slot) {
         const toggle = document.getElementById('doctor-toggle');
         const knob = document.getElementById('doctor-knob');
 
-        if (!laser || !m1) return;
+        if (!container || !laser || !m1) return;
 
-        function runCycle() {
+        createManagedLoop(container, (api) => {
           [m1, m2, m3].forEach((m) => m && m.classList.remove('show'));
           if (alertBox) alertBox.classList.remove('show');
           if (toggle) toggle.style.backgroundColor = 'rgba(255,255,255,0.10)';
           if (knob) knob.style.transform = 'translateX(0px)';
 
-          // Laser sweep down
           laser.style.transition = 'none';
           laser.style.top = '8%';
           laser.style.opacity = '1';
@@ -6341,76 +7122,69 @@ if ('IntersectionObserver' in window && slot) {
             });
           });
 
-          setTimeout(() => {
+          api.timeout(() => {
             laser.style.opacity = '0';
             if (m1) m1.classList.add('show');
             if (label) label.textContent = 'STRUCTURING SALTS';
           }, 1500);
 
-          setTimeout(() => {
+          api.timeout(() => {
             if (m2) m2.classList.add('show');
           }, 2050);
 
-          setTimeout(() => {
+          api.timeout(() => {
             if (m3) m3.classList.add('show');
             if (label) label.textContent = 'CONFIDENCE GATE CHECK';
           }, 2600);
 
-          setTimeout(() => {
+          api.timeout(() => {
             if (alertBox) alertBox.classList.add('show');
             if (label) label.textContent = 'SALT CONFLICT CAUGHT';
           }, 3400);
 
-          setTimeout(() => {
+          api.timeout(() => {
             if (toggle) toggle.style.backgroundColor = 'rgba(34,197,139,0.55)';
             if (knob) knob.style.transform = 'translateX(16px)';
             if (label) label.textContent = '24H DOCTOR LINK ACTIVE';
           }, 4400);
-
-          setTimeout(runCycle, 8200);
-        }
-
-        runCycle();
+        }, 8200);
       }
 
-      // 5. RupeeRadar Offline Notification & ML Ledger Loop
+      // 5. RupeeRadar Offline Notification & ML Ledger Loop (Viewport-Gated)
       function startRupeeLoop() {
+        const ledger = document.getElementById('rupee-ledger');
         const items = document.querySelectorAll('#rupee-ledger .tx-item');
         const bar = document.getElementById('reconcile-bar');
         const label = document.getElementById('reconcile-label');
 
-        if (!items.length || !bar) return;
+        if (!ledger || !items.length || !bar) return;
 
-        function runCycle() {
+        createManagedLoop(ledger, (api) => {
           items.forEach((el) => el.classList.remove('show'));
           bar.style.width = '12%';
           if (label) label.textContent = 'Listening to SMS/UPI Layer...';
 
-          setTimeout(() => {
+          api.timeout(() => {
             if (items[0]) items[0].classList.add('show');
             bar.style.width = '44%';
             if (label) label.textContent = 'Stage 1–2 Local Match (99.1%)';
           }, 700);
 
-          setTimeout(() => {
+          api.timeout(() => {
             if (items[1]) items[1].classList.add('show');
             bar.style.width = '74%';
             if (label) label.textContent = 'Recurring SIP Auto-Tagged';
           }, 1800);
 
-          setTimeout(() => {
+          api.timeout(() => {
             if (items[2]) items[2].classList.add('show');
             bar.style.width = '98%';
             if (label) label.textContent = '~98% Accuracy · Reconciled ✓';
           }, 2900);
-
-          setTimeout(runCycle, 7600);
-        }
-
-        runCycle();
+        }, 7600);
       }
 
-      // 6. Resume Agentic AI Pipeline Recursive ATS Eval Loop
+      // 6. Resume Agentic AI Pipeline Recursive ATS Eval Loop (Viewport-Gated)
       function startAtsLoop() {
         const stepEl = document.getElementById('ats-loop-step');
         const scoreEl = document.getElementById('ats-score-val');
@@ -6424,7 +7198,7 @@ if ('IntersectionObserver' in window && slot) {
         ];
         let idx = 0;
 
-        setInterval(() => {
+        createManagedLoop(stepEl.closest('.glass-panel') || stepEl, () => {
           idx = (idx + 1) % steps.length;
           const s = steps[idx];
           stepEl.textContent = s.text;
@@ -6434,7 +7208,7 @@ if ('IntersectionObserver' in window && slot) {
         }, 2800);
       }
 
-      // 7. ICICI Bank RBI Credential Rotation Telemetry Loop
+      // 7. ICICI Bank RBI Credential Rotation Telemetry Loop (Viewport-Gated)
       function startVaultLoop() {
         const svcEl = document.getElementById('vault-service-name');
         const hashEl = document.getElementById('vault-hash-val');
@@ -6448,7 +7222,7 @@ if ('IntersectionObserver' in window && slot) {
         ];
         let idx = 0;
 
-        setInterval(() => {
+        createManagedLoop(svcEl.closest('.glass-panel') || svcEl, () => {
           idx = (idx + 1) % cycles.length;
           const c = cycles[idx];
           svcEl.textContent = c.svc;
@@ -6460,7 +7234,8 @@ if ('IntersectionObserver' in window && slot) {
       // 8. Fixed Three.js Scroll-Choreographed Background Scene
       function initThreeBackground() {
         const canvas = document.getElementById('bg-canvas');
-        if (!canvas || typeof THREE === 'undefined') return;
+        const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!canvas || typeof THREE === 'undefined' || prefersReducedMotion || window.innerWidth < 768) return;
 
         try {
           const renderer = new THREE.WebGLRenderer({
@@ -6611,8 +7386,16 @@ if ('IntersectionObserver' in window && slot) {
           updateScrollTarget();
           const clock = new THREE.Clock();
 
+          let threeRafId = null;
+
+          const reducedMotionMq = window.matchMedia('(prefers-reduced-motion: reduce)');
+
           function animate() {
-            requestAnimationFrame(animate);
+            if (document.hidden || window.innerWidth < 768 || reducedMotionMq.matches) {
+              threeRafId = null;
+              return;
+            }
+            threeRafId = requestAnimationFrame(animate);
             const t = clock.getElapsedTime();
 
             // Damped scroll interpolation
@@ -6646,6 +7429,17 @@ if ('IntersectionObserver' in window && slot) {
             renderer.render(scene, camera);
           }
 
+          function syncThreeActive() {
+            if (!document.hidden && window.innerWidth >= 768 && !reducedMotionMq.matches && !threeRafId) {
+              animate();
+            }
+          }
+          document.addEventListener('visibilitychange', syncThreeActive);
+          window.addEventListener('resize', syncThreeActive, { passive: true });
+          if (reducedMotionMq.addEventListener) {
+            reducedMotionMq.addEventListener('change', syncThreeActive);
+          }
+
           animate();
         } catch (err) {
           // Graceful degradation if WebGL context is unavailable
@@ -6653,19 +7447,149 @@ if ('IntersectionObserver' in window && slot) {
         }
       }
 
-      // Initialize all loops safely after window load
+      // Mobile-Only Navigation Drawer Helpers
+      window.toggleMobileMenu = function () {
+        const drawer = document.getElementById('mobile-nav-drawer');
+        const btn = document.getElementById('mobile-nav-toggle');
+        const iconOpen = document.getElementById('mobile-menu-icon-open');
+        const iconClose = document.getElementById('mobile-menu-icon-close');
+        if (!drawer) return;
+        const isOpen = !drawer.classList.contains('hidden');
+        drawer.classList.toggle('hidden', isOpen);
+        if (btn) btn.setAttribute('aria-expanded', String(!isOpen));
+        if (iconOpen) iconOpen.classList.toggle('hidden', !isOpen);
+        if (iconClose) iconClose.classList.toggle('hidden', isOpen);
+      };
+
+      window.closeMobileMenu = function () {
+        const drawer = document.getElementById('mobile-nav-drawer');
+        const btn = document.getElementById('mobile-nav-toggle');
+        const iconOpen = document.getElementById('mobile-menu-icon-open');
+        const iconClose = document.getElementById('mobile-menu-icon-close');
+        if (drawer) drawer.classList.add('hidden');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+        if (iconOpen) iconOpen.classList.remove('hidden');
+        if (iconClose) iconClose.classList.add('hidden');
+      };
+
+      // Mobile-Only Brainstorming Flow Loop (Viewport-Gated · Zero clipping)
+      function startMobileBrainstormLoop() {
+        const flowEl = document.getElementById('mobile-thinking-flow');
+        const statusEl = document.getElementById('mobile-board-status');
+        const problemEl = document.getElementById('m-problem-text');
+        const c1 = document.getElementById('m-card-1');
+        const c2 = document.getElementById('m-card-2');
+        const c3 = document.getElementById('m-card-3');
+        const c4 = document.getElementById('m-card-4');
+        if (!flowEl || !problemEl || !c1) return;
+
+        const prompts = [
+          'Why do families still lose critical prescriptions before ER visits?',
+          'Why manually tweak resumes 50 times when an eval loop can score ATS?'
+        ];
+        let pIdx = 0;
+
+        createManagedLoop(flowEl, (api) => {
+          const phrase = prompts[pIdx % prompts.length];
+          pIdx++;
+
+          problemEl.textContent = phrase;
+          [c1, c2, c3, c4].forEach((c) => c && c.classList.remove('m-active', 'm-killed'));
+          c1.classList.add('m-active');
+          if (statusEl) statusEl.textContent = '01 · framing friction';
+
+          api.timeout(() => {
+            c1.classList.remove('m-active');
+            if (c2) c2.classList.add('m-killed');
+            if (statusEl) statusEl.textContent = '02 · manual v1 cut ✕';
+          }, 2200);
+
+          api.timeout(() => {
+            if (c3) c3.classList.add('m-active');
+            if (statusEl) statusEl.textContent = '03 · automated + guardrails ✓';
+          }, 3600);
+
+          api.timeout(() => {
+            if (c4) c4.classList.add('m-active');
+            if (statusEl) statusEl.textContent = 'shipped to production ✓';
+          }, 5000);
+        }, 8400);
+      }
+
+      // Pause decorative CSS keyframe animations on off-screen sections
+      function initOffscreenCssPauser() {
+        if (!('IntersectionObserver' in window)) return;
+        const sections = document.querySelectorAll('main > section');
+        const secObs = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              entry.target.classList.toggle('section-paused', !entry.isIntersecting);
+            });
+          },
+          { threshold: 0.01, rootMargin: '120px 0px' }
+        );
+        sections.forEach((sec) => secObs.observe(sec));
+      }
+
+      // Auto-hide Mobile Sticky Dock when Contact section is in view
+      function initMobileStickyDock() {
+        const dock = document.getElementById('mobile-sticky-dock');
+        const contact = document.getElementById('contact');
+        if (!dock || !contact || !('IntersectionObserver' in window)) return;
+        const dockObserver = new IntersectionObserver(
+          (entries) => {
+            const inContact = entries[0].isIntersecting;
+            dock.style.transform = inContact ? 'translateY(110%)' : 'translateY(0)';
+          },
+          { threshold: 0.15 }
+        );
+        dockObserver.observe(contact);
+      }
+
+      // Initialize all loops safely after window load (supports live DevTools mobile/desktop toggle)
       window.onload = function () {
-  startBrainstormLoop();
-  startMediLogLoop();
-  startRupeeLoop();
-  startAtsLoop();
-  startVaultLoop();
-  if ('requestIdleCallback' in window) {
-    requestIdleCallback(() => initThreeBackground(), { timeout: 2000 });
-  } else {
-    setTimeout(initThreeBackground, 1200);
-  }
-};
+        const mobileMq = window.matchMedia('(max-width: 767px)');
+        let desktopStarted = false;
+        let mobileStarted = false;
+        let threeStarted = false;
+
+        function syncViewportLoops() {
+          if (mobileMq.matches) {
+            if (!mobileStarted) {
+              mobileStarted = true;
+              startMobileBrainstormLoop();
+              initMobileStickyDock();
+            }
+          } else {
+            if (!desktopStarted) {
+              desktopStarted = true;
+              startBrainstormLoop();
+            }
+            const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (!threeStarted && !prefersReducedMotion) {
+              threeStarted = true;
+              if ('requestIdleCallback' in window) {
+                requestIdleCallback(() => initThreeBackground(), { timeout: 2000 });
+              } else {
+                setTimeout(initThreeBackground, 1200);
+              }
+            }
+          }
+        }
+
+        syncViewportLoops();
+        if (mobileMq.addEventListener) {
+          mobileMq.addEventListener('change', syncViewportLoops);
+        } else if (mobileMq.addListener) {
+          mobileMq.addListener(syncViewportLoops);
+        }
+
+        startMediLogLoop();
+        startRupeeLoop();
+        startAtsLoop();
+        startVaultLoop();
+        initOffscreenCssPauser();
+      };
     })();
   </script>
 </body>
